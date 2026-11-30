@@ -51,7 +51,7 @@ In productie heeft elke container een `readinessProbe`, `resources.requests` en 
 
 ### F-R5: CI/CD aanwezig
 
-Een workflow in `.github/workflows/` die bij een push naar `main` (met een `paths`- of `paths-ignore`-filter) een image bouwt en met Helm deployt; elke job heeft `timeout-minutes`. Het register (GHCR of Docker Hub) maakt niet uit.
+Een workflow in `.github/workflows/` die bij een push naar `main` (met een `paths`- of `paths-ignore`-filter) een image bouwt en met Helm deployt; elke job heeft `timeout-minutes`. Deze controle kijkt niet naar het register; de opdracht vraagt GHCR.
 
 ### F-R6: Live via HTTPS
 
