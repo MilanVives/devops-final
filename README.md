@@ -31,7 +31,7 @@ Een volledige PASS garandeert geen maximumscore — de docent beoordeelt het geh
 
 ### F-R0: project.yaml ingevuld
 
-`naam`, `studentennummer`, `github`, `dockerhub` en `live_url` zijn ingevuld.
+`naam`, `studentennummer`, `github` en `live_url` zijn ingevuld.
 
 ### F-R1: Helm chart geldig
 
@@ -51,7 +51,7 @@ In productie heeft elke container een `readinessProbe`, `resources.requests` en 
 
 ### F-R5: CI/CD aanwezig
 
-Een workflow in `.github/workflows/` die bij een push naar `main` (met `paths`-filter) bouwt en met Helm deployt; elke job heeft `timeout-minutes`.
+Een workflow in `.github/workflows/` die bij een push naar `main` (met een `paths`- of `paths-ignore`-filter) een image bouwt en met Helm deployt; elke job heeft `timeout-minutes`. Het register (GHCR of Docker Hub) maakt niet uit.
 
 ### F-R6: Live via HTTPS
 
